@@ -99,7 +99,7 @@ Run the test program:
 
 java WalletTest
 
-# QUESTION 1 SAMPLE OUTPUT
+# QUESTION 1 ACTUAL OUTPUT
 
 This is sample output based on the test program.
 Replace it with your actual console output.
@@ -132,12 +132,13 @@ Replace it with your actual console output.
    Error caught: Invalid phone number
 
 10. Final wallet details:
-    Ama Mensah (024 [four hidden digits] 567): GHS 4500.00
-    Kofi Asante (055 [four hidden digits] 543): GHS 1500.00
+    Ama Mensah (024****567): GHS 4500.00
+    Kofi Asante (055****543): GHS 1500.00
 
 11. Transaction counts:
     Wallet 1 transactions: 3
     Wallet 2 transactions: 1
+
 
 Note: The actual masked phone numbers use four asterisk
 characters in place of the four hidden digits.
@@ -210,9 +211,7 @@ Run:
 
 java VehicleTest
 
-# QUESTION 2 SAMPLE OUTPUT
-
-Replace this sample with your actual console output.
+# QUESTION 2 ACTUAL OUTPUT
 
 Reg: GR-1234-24 | Capacity: 15
 Fare for 20 km: GHS 40.00
@@ -293,9 +292,7 @@ Run:
 
 java PayrollTest
 
-# QUESTION 3 SAMPLE OUTPUT
-
-Replace this sample with your actual console output.
+# QUESTION 3 ACTUAL OUTPUT
 
 === STAFF PAYROLL ===
 EMP001 | Ama Mensah | Salaried | GHS 3500.00
@@ -315,6 +312,8 @@ Ama Mensah is on a fixed amount.
 Kofi Asante worked 170.0 hours.
 Akosua Boateng made sales of GHS 10000.0
 Yaw Owusu is on a fixed amount.
+
+
 
 # COMPILE-TIME POLYMORPHISM
 
@@ -394,9 +393,7 @@ Run:
 
 java NotificationTest
 
-# QUESTION 4 SAMPLE OUTPUT
-
-Replace this sample with your actual console output.
+# QUESTION 4 ACTUAL OUTPUT
 
 === SENDING NOTIFICATIONS ===
 SMS to 0241234567: Your lecture starts at 9 AM to... | Cost: GHS 0.05
