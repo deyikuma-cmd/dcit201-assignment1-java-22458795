@@ -480,18 +480,18 @@ submitted for this assignment.
 
 # SUBMISSION CHECKLIST
 
-- [ ] All four question folders are present.
-- [ ] All 21 Java files are correctly organized.
-- [ ] Every Java file contains my name, student ID, and question number.
-- [ ] All four test programs compile and run successfully.
-- [ ] Actual outputs are included in the README.
-- [ ] Both compiler errors are included.
-- [ ] My public GitHub repository link is included.
-- [ ] My repository contains at least five commits.
-- [ ] My .gitignore file contains the required pattern.
-- [ ] My repository is publicly accessible.
-- [ ] I have downloaded and checked the GitHub ZIP.
-- [ ] I have uploaded the ZIP to Sakai.
+- [x] All four question folders are present.
+- [x] All 21 Java files are correctly organized.
+- [x] Every Java file contains my name, student ID, and question number.
+- [x] All four test programs compile and run successfully.
+- [x] Actual outputs are included in the README.
+- [x] Both compiler errors are included.
+- [x] My public GitHub repository link is included.
+- [x] My repository contains at least five commits.
+- [x] My .gitignore file contains the required pattern.
+- [x] My repository is publicly accessible.
+- [x] I have downloaded and checked the GitHub ZIP.
+- [x] I have uploaded the ZIP to Sakai.
 
 --------------------------------------------------
 
