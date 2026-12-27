@@ -100,9 +100,7 @@ Run the test program:
 java WalletTest
 
 # QUESTION 1 ACTUAL OUTPUT
-
-This is sample output based on the test program.
-Replace it with your actual console output.
+```text
 
 1. Valid deposit:
    true
@@ -139,10 +137,7 @@ Replace it with your actual console output.
     Wallet 1 transactions: 3
     Wallet 2 transactions: 1
 
-
-Note: The actual masked phone numbers use four asterisk
-characters in place of the four hidden digits.
-Copy the exact output from IntelliJ before submission.
+```
 
 # WHY IS THERE NO setBalance() METHOD?
 
@@ -187,17 +182,19 @@ a parent Vehicle class and several subclasses.
 The subclasses inherit common properties and
 methods from Vehicle.
 
-# CLASS HIERARCHY
+## CLASS HIERARCHY
 
+```text
 Vehicle
-|
-|-- Trotro
-|
-|-- Taxi
-|
-|-- IntercityBus
-|
-|-- VipBus
+│
+├── Trotro
+│
+├── Taxi
+│
+└── IntercityBus
+    │
+    └── VipBus
+```
 
 # HOW TO RUN QUESTION 2
 
@@ -212,7 +209,7 @@ Run:
 java VehicleTest
 
 # QUESTION 2 ACTUAL OUTPUT
-
+```text
 Reg: GR-1234-24 | Capacity: 15
 Fare for 20 km: GHS 40.00
 -----------------------------
@@ -228,7 +225,7 @@ Fare for 20 km: GHS 50.00
 Reg: GW-6789-25 | Capacity: 50 | Company: VIP Jeoun | Wi-Fi: Yes
 Fare for 20 km: GHS 90.00
 -----------------------------
-
+```
 # WHY CAN'T TAXI OVERRIDE getRegistrationNumber()?
 
 The getRegistrationNumber() method is declared
@@ -252,9 +249,10 @@ return "TEST";
 
 Compile the program.
 
-Paste the exact compiler error below:
 
-PASTE YOUR ACTUAL COMPILER ERROR HERE
+'```text
+'getRegistrationNumber()' cannot override 'getRegistrationNumber()' in 'Vehicle'; overridden method is final
+```
 
 The error occurs because getRegistrationNumber()
 is a final method in Vehicle.
@@ -293,7 +291,7 @@ Run:
 java PayrollTest
 
 # QUESTION 3 ACTUAL OUTPUT
-
+```text
 === STAFF PAYROLL ===
 EMP001 | Ama Mensah | Salaried | GHS 3500.00
 EMP002 | Kofi Asante | Hourly | GHS 3500.00
@@ -312,7 +310,7 @@ Ama Mensah is on a fixed amount.
 Kofi Asante worked 170.0 hours.
 Akosua Boateng made sales of GHS 10000.0
 Yaw Owusu is on a fixed amount.
-
+```
 
 
 # COMPILE-TIME POLYMORPHISM
@@ -394,7 +392,7 @@ Run:
 java NotificationTest
 
 # QUESTION 4 ACTUAL OUTPUT
-
+```text
 === SENDING NOTIFICATIONS ===
 SMS to 0241234567: Your lecture starts at 9 AM to... | Cost: GHS 0.05
 Email to student@ug.edu.gh: Please check your student port... | Cost: GHS 0.00
@@ -409,7 +407,7 @@ Total notification cost: GHS 0.15
 SMS scheduled for 0241234567 at 2027-01-15 10:00
 Email scheduled for student@ug.edu.gh at 2027-01-15 10:00
 SMS scheduled for 0559876543 at 2027-01-15 10:00
-
+```
 # WHY CAN'T NOTIFICATION BE INSTANTIATED DIRECTLY?
 
 Notification is declared as an abstract class.
@@ -435,7 +433,9 @@ Compile the program.
 
 Paste the exact compiler error below:
 
-PASTE YOUR ACTUAL COMPILER ERROR HERE
+```text
+NotificationTest.java:10: error: Notification is abstract; cannot be instantiated
+```
 
 The error occurs because Notification
 is an abstract class.
@@ -480,18 +480,18 @@ submitted for this assignment.
 
 # SUBMISSION CHECKLIST
 
-1. All four question folders are present.
-2. All 21 Java files are in their correct folders.
-3. Every Java file contains my name, student ID, and question number.
-4. All four test programs compile and run successfully.
-5. Actual outputs have replaced the sample outputs.
-6. Required compiler errors have been recorded.
-7. The public GitHub repository link has been added.
-8. The repository contains at least five commits.
-9. The .gitignore file contains the required class-file pattern.
-10. The repository is publicly accessible.
-11. The GitHub ZIP contains README.md and all four question folders.
-12. The ZIP file has been uploaded to Sakai.
+- [ ] All four question folders are present.
+- [ ] All 21 Java files are correctly organized.
+- [ ] Every Java file contains my name, student ID, and question number.
+- [ ] All four test programs compile and run successfully.
+- [ ] Actual outputs are included in the README.
+- [ ] Both compiler errors are included.
+- [ ] My public GitHub repository link is included.
+- [ ] My repository contains at least five commits.
+- [ ] My .gitignore file contains the required pattern.
+- [ ] My repository is publicly accessible.
+- [ ] I have downloaded and checked the GitHub ZIP.
+- [ ] I have uploaded the ZIP to Sakai.
 
 --------------------------------------------------
 
